@@ -1,0 +1,1166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Student Information System vs Campus Management System</title>
+    <meta
+      name="description"
+      content="What a student information system (SIS) does, how a campus management system differs, and which one your institution needs. Simple comparison table inside."
+    />
+    <link
+      rel="canonical"
+      href="https://www.regentcampusd2.com/insights/student-information-system-vs-campus-management-system"
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:title"
+      content="Student Information System vs Campus Management System"
+    />
+    <meta
+      property="og:description"
+      content="What a student information system (SIS) does, how a campus management system differs, and which one your institution needs. Simple comparison table inside."
+    />
+    <meta
+      property="og:url"
+      content="https://www.regentcampusd2.com/insights/student-information-system-vs-campus-management-system"
+    />
+    <meta
+      property="og:image"
+      content="https://www.regentcampusd2.com/assets/images/post1-hero-sis-vs-campus-management.webp"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Student information system vs campus management system comparison"
+    />
+    <link rel="icon" type="image/png" href="assets/insights/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/insights/insights.css" />
+    <link rel="stylesheet" href="assets/insights/prototype-chrome.css" />
+    <style>
+      :root {
+        --article-navy: #0d1e3b;
+        --article-blue: #2563eb;
+        --article-orange: #ff7a00;
+      }
+
+      body {
+        color: var(--article-navy);
+        font-family: Inter, Arial, sans-serif;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: Inter, Arial, sans-serif;
+      }
+
+      .skip-link {
+        position: fixed;
+        z-index: 100;
+        top: 8px;
+        left: 8px;
+        transform: translateY(-150%);
+        padding: 10px 14px;
+        background: #fff;
+        color: var(--article-navy);
+        border-radius: 6px;
+      }
+
+      .skip-link:focus {
+        transform: translateY(0);
+      }
+
+      .article-hero {
+        padding: 118px 20px 34px;
+        background: #f7f9fc;
+      }
+
+      .article-hero-content {
+        width: min(1100px, 100%);
+        margin: 0 auto;
+      }
+
+      .article-hero .breadcrumb {
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+      }
+
+      .article-category {
+        display: inline-block;
+        margin: 0 0 14px;
+        padding: 5px 12px;
+        border-radius: 999px;
+        background: var(--article-orange);
+        color: #fff;
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .article-hero h1 {
+        max-width: 850px;
+        margin: 0 0 16px;
+        color: var(--article-navy);
+        font-size: clamp(36px, 5vw, 58px);
+        font-weight: 700;
+        line-height: 1.12;
+        letter-spacing: -0.04em;
+      }
+
+      .article-byline {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 0;
+        color: #53647b;
+        font-size: 14px;
+      }
+
+      .article-hero-image {
+        display: block;
+        width: min(1100px, calc(100% - 40px));
+        aspect-ratio: 1200 / 630;
+        margin: 0 auto;
+        border-radius: 16px;
+        object-fit: cover;
+        background: #e6ebf2;
+      }
+
+      .article-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 760px) 300px;
+        gap: 40px;
+        align-items: start;
+        width: min(1100px, calc(100% - 40px));
+        margin: 34px auto 72px;
+      }
+
+      .article-content {
+        min-width: 0;
+        color: #26384f;
+        font-size: 17px;
+        line-height: 1.75;
+      }
+
+      .article-content > * {
+        margin-top: 0;
+      }
+
+      .article-content p {
+        margin-bottom: 20px;
+      }
+
+      .article-content a {
+        color: var(--article-blue);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .article-content h2 {
+        margin: 42px 0 16px;
+        color: var(--article-navy);
+        font-size: clamp(25px, 3vw, 32px);
+        font-weight: 700;
+        line-height: 1.25;
+        letter-spacing: -0.025em;
+        scroll-margin-top: 30px;
+      }
+
+      .article-content h2:first-of-type {
+        margin-top: 36px;
+      }
+
+      .article-content ul,
+      .article-content ol {
+        margin: 0 0 22px;
+        padding-left: 26px;
+      }
+
+      .article-content li {
+        padding-left: 4px;
+        margin-bottom: 10px;
+      }
+
+      .article-content li::marker {
+        color: var(--article-blue);
+      }
+
+      .article-content li strong,
+      .article-content strong {
+        color: var(--article-navy);
+        font-weight: 700;
+      }
+
+      .quick-answer {
+        margin: 0 0 34px;
+        padding: 24px;
+        border-left: 4px solid var(--article-blue);
+        border-radius: 12px;
+        background: #eaf1ff;
+        color: var(--article-navy);
+      }
+
+      .quick-answer p {
+        margin: 0;
+      }
+
+      .article-image,
+      .article-diagram {
+        margin: 32px 0;
+      }
+
+      .article-image img,
+      .article-diagram img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border-radius: 12px;
+        object-fit: cover;
+        background: #e6ebf2;
+      }
+
+      .article-diagram figcaption {
+        margin-top: 8px;
+        color: #53647b;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .table-scroll {
+        max-width: 100%;
+        margin: 20px 0 28px;
+        overflow-x: auto;
+        border-radius: 10px;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .article-content table {
+        width: 100%;
+        min-width: 620px;
+        border-collapse: collapse;
+        background: #fff;
+        font-size: 15px;
+        line-height: 1.55;
+      }
+
+      .article-content th,
+      .article-content td {
+        padding: 13px 15px;
+        border: 1px solid #e1e6ee;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      .article-content thead {
+        background: var(--article-navy);
+        color: #fff;
+      }
+
+      .article-content thead th {
+        font-weight: 700;
+      }
+
+      .article-content tbody tr:nth-child(even) {
+        background: #f7f9fc;
+      }
+
+      .article-sidebar {
+        position: sticky;
+        top: 24px;
+      }
+
+      .toc-card,
+      .sidebar-demo {
+        padding: 20px;
+        border: 1px solid #e1e6ee;
+        border-radius: 12px;
+        background: #fff;
+        box-shadow: 0 10px 30px rgba(13, 30, 59, 0.06);
+      }
+
+      .toc-card summary {
+        color: var(--article-navy);
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .toc-card summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .toc-card ul {
+        display: grid;
+        gap: 10px;
+        margin: 16px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .toc-card li {
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.45;
+      }
+
+      .toc-card a {
+        color: #42556f;
+        text-decoration: none;
+      }
+
+      .toc-card a:hover,
+      .toc-card a:focus-visible {
+        color: var(--article-blue);
+      }
+
+      .sidebar-demo {
+        margin-top: 18px;
+        background: #f7f9fc;
+      }
+
+      .sidebar-demo h2 {
+        margin: 0 0 8px;
+        color: var(--article-navy);
+        font-size: 20px;
+        line-height: 1.3;
+      }
+
+      .sidebar-demo p {
+        margin: 0 0 16px;
+        color: #53647b;
+        font-size: 14px;
+      }
+
+      .demo-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 10px 16px;
+        border-radius: 7px;
+        background: var(--article-orange);
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .demo-button:hover,
+      .demo-button:focus-visible {
+        background: #e96d00;
+        color: #fff;
+      }
+
+      .cta-band {
+        margin: 46px 0;
+        padding: 32px;
+        border-radius: 14px;
+        background: var(--article-navy);
+        color: #fff;
+      }
+
+      .cta-band h2 {
+        margin: 0 0 18px;
+        color: #fff;
+      }
+
+      .cta-band .demo-button {
+        color: #fff;
+      }
+
+      .faq-list {
+        margin-top: 20px;
+        border-top: 1px solid #dce3ed;
+      }
+
+      .faq-list details {
+        border-bottom: 1px solid #dce3ed;
+      }
+
+      .faq-list summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 17px 0;
+        color: var(--article-navy);
+        cursor: pointer;
+        list-style: none;
+      }
+
+      .faq-list summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .faq-list summary::after {
+        flex: 0 0 auto;
+        color: var(--article-blue);
+        content: "+";
+        font-size: 24px;
+        line-height: 1;
+      }
+
+      .faq-list details[open] summary::after {
+        content: "−";
+      }
+
+      .faq-list h3 {
+        margin: 0;
+        color: inherit;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 1.45;
+      }
+
+      .faq-list details > p {
+        margin: 0 0 20px;
+      }
+
+      @media (max-width: 900px) {
+        .article-layout {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-sidebar {
+          position: static;
+          grid-row: 1;
+        }
+
+        .toc-card:not([open]) > ul {
+          display: none;
+        }
+
+        .toc-card[open] > ul {
+          display: grid;
+        }
+
+      }
+
+      @media (min-width: 901px) {
+        .toc-card summary {
+          display: none;
+        }
+
+        .toc-card > ul {
+          margin-top: 0;
+        }
+      }
+
+      @media (max-width: 600px) {
+        .article-hero {
+          padding: 106px 20px 26px;
+        }
+
+        .article-hero-image {
+          width: calc(100% - 40px);
+        }
+
+        .article-layout {
+          width: calc(100% - 40px);
+          margin-top: 22px;
+        }
+
+        .article-content {
+          font-size: 16px;
+        }
+
+        .quick-answer {
+          padding: 20px;
+        }
+
+        .cta-band {
+          padding: 24px 20px;
+        }
+
+        .article-content th,
+        .article-content td {
+          padding: 11px 12px;
+        }
+      }
+    </style>
+    <script src="assets/insights/navigation.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "headline": "Student Information System vs Campus Management System: What's the Difference?",
+            "description": "What a student information system (SIS) does, how a campus management system differs, and which one your institution needs. Simple comparison table inside.",
+            "image": "https://www.regentcampusd2.com/assets/images/post1-hero-sis-vs-campus-management.webp",
+            "datePublished": "2026-12-08",
+            "dateModified": "2026-12-08",
+            "author": {
+              "@type": "Organization",
+              "name": "Regsoft"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Regsoft"
+            },
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://www.regentcampusd2.com/insights/student-information-system-vs-campus-management-system"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is a campus management system the same as a student information system?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. A student information system manages the official academic record after enrolment. A campus management system manages the wider journey, including recruitment, admissions, fees and exams, and usually connects to the SIS."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can a campus management system replace an SIS?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Some platforms include SIS features, but many institutions keep their existing SIS for grades and transcripts and use a campus platform for everything around it, connected through integrations."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between an SIS and an LMS?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "An SIS stores records such as courses, grades and attendance. A learning management system (LMS) delivers course content and assignments. They are usually connected."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which is better for admissions teams?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A campus management system, because it covers enquiries, applications, documents, interviews and offers before a student exists in the SIS."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What data moves from a campus management system to an SIS?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Usually the student's personal details, programme, intake, fee status and key documents. Grades and attendance then live in the SIS."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is an ERP the same as a campus management system?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Not exactly. An ERP usually covers finance, HR and payroll across the whole institution. A campus management system focuses on the student journey and connects to the ERP and SIS."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which comes first: SIS or campus management system?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Most institutions already have an SIS. If the pain is in recruitment and admissions, add a campus management system and connect it to the existing SIS."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.regentcampusd2.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Insights",
+                "item": "https://www.regentcampusd2.com/insights"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Student Information System vs Campus Management System",
+                "item": "https://www.regentcampusd2.com/insights/student-information-system-vs-campus-management-system"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body data-page="article" class="article-page bg-white text-slate-900 antialiased">
+    <a class="skip-link" href="#article-content">Skip to insights</a>
+    <header class="site" id="hdr">
+      <div class="pillnav">
+        <a class="brand" data-go="home" href="index.html" aria-label="Regsoft home">
+          <img class="brandlogo" src="assets/insights/regsoft-logo.png" alt="Regsoft" />
+        </a>
+        <nav class="main" id="mainnav" aria-label="Main">
+          <button type="button" aria-expanded="false" aria-controls="p-services" data-k="services">
+            Services<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" stroke="currentColor" stroke-width="1.5" fill="none" /></svg>
+          </button>
+          <button type="button" aria-expanded="false" aria-controls="p-products" data-k="products">
+            Products<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" stroke="currentColor" stroke-width="1.5" fill="none" /></svg>
+          </button>
+          <a href="insights.html" data-go="insights">Insights</a>
+          <button type="button" aria-expanded="false" aria-controls="p-about" data-k="about">
+            About us<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" stroke="currentColor" stroke-width="1.5" fill="none" /></svg>
+          </button>
+          <a href="index.html?page=careers" data-go="careers">Careers</a>
+          <button type="button" aria-expanded="false" aria-controls="p-newsroom" data-k="newsroom">
+            Newsroom<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" stroke="currentColor" stroke-width="1.5" fill="none" /></svg>
+          </button>
+        </nav>
+        <a class="ncta" data-go="contact" href="index.html?page=contact">Contact us</a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path d="M3 8h16M3 14h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="mega" id="mega">
+        <div class="mpanel rx-mp" id="p-services" role="region" aria-label="Services">
+          <div class="intro">
+            <h2>Services</h2>
+            <p>Technology services we deliver for organisations worldwide.</p>
+            <a data-go="services" href="index.html?page=services">All services →</a>
+          </div>
+          <ul class="mlist">
+            <li><a href="index.html?page=svc-software" data-go="svc-software"><strong>Software Engineering &amp; Enterprise Solutions</strong><span>Custom software and enterprise platforms</span></a></li>
+            <li><a href="index.html?page=svc-cloud" data-go="svc-cloud"><strong>Cloud &amp; IT Infrastructure</strong><span>Secure, resilient infrastructure</span></a></li>
+            <li><a href="index.html?page=svc-managed" data-go="svc-managed"><strong>Managed IT Services</strong><span>Proactive technology operations</span></a></li>
+            <li><a href="index.html?page=svc-consulting" data-go="svc-consulting"><strong>IT Consulting</strong><span>Technology strategy and transformation</span></a></li>
+            <li><a href="index.html?page=svc-web" data-go="svc-web"><strong>Web &amp; Application Development</strong><span>Websites, portals and applications</span></a></li>
+            <li><a href="index.html?page=svc-marketing" data-go="svc-marketing"><strong>Digital Marketing &amp; Branding</strong><span>Distinctive digital presence</span></a></li>
+          </ul>
+        </div>
+        <div class="mpanel rx-mp" id="p-products" role="region" aria-label="Products">
+          <div class="intro"><h2>Products</h2><p>Connected platforms for education and business.</p><a href="index.html?page=products" data-go="products">All products →</a></div>
+          <ul class="mlist">
+            <li><a href="index.html?page=products/ni-mindset"><strong>NI Mindset</strong><span>Digital learning and development</span></a></li>
+            <li><a href="index.html?page=products/campus-d2"><strong>Campus D²</strong><span>Connected campus management</span></a></li>
+            <li><a href="index.html?page=products/school-d2"><strong>School D²</strong><span>School management platform</span></a></li>
+            <li><a href="index.html?page=products/corporate-d2"><strong>Corporate D²</strong><span>Business operations platform</span></a></li>
+          </ul>
+        </div>
+        <div class="mpanel rx-mp" id="p-about" role="region" aria-label="About us">
+          <div class="intro"><h2>About us</h2><p>Learn about our people and how we work.</p><a href="index.html?page=about" data-go="about">Who we are →</a></div>
+          <ul class="mlist">
+            <li><a href="index.html?page=leadership" data-go="leadership"><strong>Leadership</strong><span>Meet our leadership team</span></a></li>
+            <li><a href="index.html?page=values" data-go="values"><strong>Our values</strong><span>What guides our work</span></a></li>
+            <li><a href="index.html?page=locations" data-go="locations"><strong>Locations</strong><span>Where to find us</span></a></li>
+            <li><a href="index.html?page=trust" data-go="trust"><strong>Trust and security</strong><span>Our commitment to security</span></a></li>
+            <li><a href="index.html?page=investors" data-go="investors"><strong>Investors</strong><span>Investor information</span></a></li>
+          </ul>
+        </div>
+        <div class="mpanel rx-mp" id="p-newsroom" role="region" aria-label="Newsroom">
+          <div class="intro"><h2>Newsroom</h2><p>Company updates, media and announcements.</p><a href="index.html?page=news" data-go="news">Press releases →</a></div>
+          <ul class="mlist">
+            <li><a href="index.html?page=news" data-go="news"><strong>Press releases</strong><span>Company announcements</span></a></li>
+            <li><a href="index.html?page=media" data-go="media"><strong>Media</strong><span>Photos, videos and brand assets</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <div class="mob" id="mob">
+      <details>
+        <summary>Services</summary>
+        <a href="index.html?page=svc-software">Software Engineering &amp; Enterprise Solutions</a>
+        <a href="index.html?page=svc-cloud">Cloud &amp; IT Infrastructure</a>
+        <a href="index.html?page=svc-managed">Managed IT Services</a>
+        <a href="index.html?page=svc-consulting">IT Consulting</a>
+        <a href="index.html?page=svc-web">Web &amp; Application Development</a>
+        <a href="index.html?page=svc-marketing">Digital Marketing &amp; Branding</a>
+      </details>
+      <details>
+        <summary>Products</summary>
+        <a href="index.html?page=products/ni-mindset">NI Mindset</a>
+        <a href="index.html?page=products/campus-d2">Campus D²</a>
+        <a href="index.html?page=products/school-d2">School D²</a>
+        <a href="index.html?page=products/corporate-d2">Corporate D²</a>
+      </details>
+      <a class="plain" href="insights.html" data-go="insights">Insights</a>
+      <details>
+        <summary>About us</summary>
+        <a href="index.html?page=about">Who we are</a>
+        <a href="index.html?page=leadership">Leadership</a>
+        <a href="index.html?page=values">Our values</a>
+        <a href="index.html?page=locations">Locations</a>
+        <a href="index.html?page=trust">Trust and security</a>
+        <a href="index.html?page=investors">Investors</a>
+      </details>
+      <a class="plain" href="index.html?page=careers" data-go="careers">Careers</a>
+      <details>
+        <summary>Newsroom</summary>
+        <a href="index.html?page=news">Press releases</a>
+        <a href="index.html?page=media">Media</a>
+      </details>
+      <a class="plain" href="index.html?page=contact" data-go="contact">Contact us</a>
+    </div>
+    <main>
+      <section class="article-hero">
+        <div class="article-hero-content">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/">Home</a><span aria-hidden="true">›</span>
+            <a href="/insights">Insights</a><span aria-hidden="true">›</span>
+            <span aria-current="page">Student Information System vs Campus Management System</span>
+          </nav>
+          <p class="article-category">Guide</p>
+          <h1>Student Information System vs Campus Management System: What's the Difference?</h1>
+          <p class="article-byline">
+            <span>Regsoft</span><span aria-hidden="true">·</span>
+            <time datetime="2026-12-08">Published 08 Dec 2026</time>
+            <span aria-hidden="true">·</span><span>8 min read</span>
+          </p>
+        </div>
+      </section>
+      <img
+        class="article-hero-image"
+        src="assets/images/post1-hero-sis-vs-campus-management.webp"
+        alt="Student information system vs campus management system comparison"
+        width="1200"
+        height="630"
+        fetchpriority="high"
+        decoding="async"
+      />
+      <section class="article-layout" id="article-content">
+        <article class="article-content">
+          <div class="quick-answer">
+            <p>
+              A <strong>student information system (SIS)</strong> stores the official record of enrolled students: personal details, courses, grades, attendance and transcripts. A <strong>campus management system</strong> covers the wider student journey, from the first enquiry through admissions, fees, classes and exams, and usually connects to the SIS rather than replacing it. Most institutions need both, working from one shared record.
+            </p>
+          </div>
+
+          <h2 id="what-is-a-student-information-system-sis">What is a student information system (SIS)?</h2>
+          <p>
+            An SIS is the system of record for students after they enrol. Registrars use it to manage course registration, timetables, grades, attendance, transcripts and graduation. It answers questions such as "Which modules is this student taking?" and "Has this student met the requirements to graduate?"
+          </p>
+          <p>
+            Because the SIS holds official academic records, it is built for accuracy and compliance. It is usually not built for marketing, follow-ups or applicant communication, which happen before a student exists in the SIS.
+          </p>
+
+          <h2 id="what-is-a-campus-management-system">What is a campus management system?</h2>
+          <p>
+            A campus management system manages the steps around the academic record. A modern platform such as <a href="/">Campus D²</a> typically covers:
+          </p>
+          <ul>
+            <li><strong>Recruitment:</strong> capturing enquiries from ads, websites, WhatsApp, fairs and agents, then scoring and assigning them (<a href="/solutions/recruit">education CRM</a>).</li>
+            <li><strong>Admissions:</strong> online applications, document checks, interviews and offer letters (<a href="/solutions/admissions">admissions management</a>).</li>
+            <li><strong>Fees and payments:</strong> deposits, instalments, scholarships and reminders.</li>
+            <li><strong>Compliance:</strong> visa milestones and document verification for international students.</li>
+            <li><strong>Teaching and assessment:</strong> live classes, scheduling and proctored online exams.</li>
+          </ul>
+          <p>
+            The aim is one record per person that follows the student from first click to final exam, so no team re-types data.
+          </p>
+          <figure class="article-diagram">
+            <img
+              src="assets/images/post1-diagram-sis-vs-cms-scope.webp"
+              alt="Scope of a student information system and a campus management system along the student journey"
+              width="1200"
+              height="675"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>Scope of a student information system and a campus management system along the student journey</figcaption>
+          </figure>
+
+          <h2 id="student-information-system-vs-campus-management-system-side-by-side">Student information system vs campus management system: side by side</h2>
+          <div class="table-scroll" role="region" aria-label="Student information system and campus management system comparison" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col"></th>
+                  <th scope="col">Student information system</th>
+                  <th scope="col">Campus management system</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Main users</th><td>Registry, academic office</td><td>Admissions, marketing, finance, faculty, leadership</td></tr>
+                <tr><th scope="row">Starts when</th><td>The student enrols</td><td>The first enquiry arrives</td></tr>
+                <tr><th scope="row">Core jobs</th><td>Courses, grades, attendance, transcripts</td><td>Recruitment, admissions, fees, compliance, classes, exams</td></tr>
+                <tr><th scope="row">Typical owner</th><td>Registrar</td><td>Admissions and operations</td></tr>
+                <tr><th scope="row">Connects to</th><td>LMS, finance, reporting</td><td>SIS, LMS, payment gateways, messaging</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="do-you-need-both">Do you need both?</h2>
+          <p>
+            Usually, yes. The SIS remains the official academic record. The campus management system handles everything that happens before and around enrolment, then hands each confirmed student to the SIS automatically. Problems start when institutions try to stretch one system into the other's job: running recruitment from the SIS means spreadsheets and inboxes, and running grades from a CRM means compliance risk.
+          </p>
+
+          <h2 id="how-to-decide-what-to-buy-first">How to decide what to buy first</h2>
+          <ul>
+            <li><strong>Losing applicants between enquiry and offer?</strong> Start with a campus platform's recruitment and admissions modules.</li>
+            <li><strong>Struggling with transcripts and timetables?</strong> Fix the SIS first.</li>
+            <li><strong>Running several disconnected tools?</strong> Choose a platform that replaces the tools around the SIS and <a href="/integrations">integrates</a> with it through exports, webhooks or APIs.</li>
+          </ul>
+
+          <h2 id="why-the-difference-matters">Why the difference matters</h2>
+          <p>
+            When the two systems are confused, institutions usually end up with one of two problems. Either the registry is asked to run recruitment from a system built for transcripts, or admissions teams build their own spreadsheets because the SIS cannot track enquiries. Both lead to the same result: the same student is typed in two or three times, nobody trusts the numbers, and applicants wait while staff chase information.
+          </p>
+          <p>
+            Knowing which system owns which job lets each team work in the right tool, and lets leadership see one clear journey from the first enquiry to graduation.
+          </p>
+
+          <h2 id="where-does-a-learning-management-system-lms-fit">Where does a learning management system (LMS) fit?</h2>
+          <p>
+            A third system often joins the conversation: the learning management system. It delivers teaching content, while the SIS records results and the campus management system runs everything around enrolment.
+          </p>
+          <div class="table-scroll" role="region" aria-label="Campus management system, student information system and learning management system roles" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">System</th>
+                  <th scope="col">Main job</th>
+                  <th scope="col">Typical examples of data</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Campus management system</th><td>Recruit, admit, collect fees, manage compliance, run classes and exams</td><td>Enquiries, applications, documents, offers, payments, visa milestones</td></tr>
+                <tr><th scope="row">Student information system</th><td>Keep the official academic record</td><td>Enrolled modules, grades, attendance, transcripts</td></tr>
+                <tr><th scope="row">Learning management system</th><td>Deliver course content and coursework</td><td>Lessons, assignments, quizzes, discussion forums</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="signs-you-have-outgrown-spreadsheets-and-a-standalone-sis">Signs you have outgrown spreadsheets and a standalone SIS</h2>
+          <figure class="article-image">
+            <img src="assets/images/post1-photo-spreadsheets.webp" alt="Admissions officer surrounded by paper files and spreadsheets" width="1200" height="675" loading="lazy" decoding="async" />
+          </figure>
+          <ul>
+            <li>Enquiries arrive by email, WhatsApp and phone, and are tracked in personal spreadsheets.</li>
+            <li>Applicants regularly email to ask about the status of their application.</li>
+            <li>Staff re-type applicant details into the SIS after an offer is accepted.</li>
+            <li>Fee reminders and document requests are sent by hand.</li>
+            <li>Leadership cannot say which marketing channel produced this year's enrolments.</li>
+            <li>Each new intake needs IT help to change forms or rules.</li>
+          </ul>
+
+          <h2 id="how-the-two-systems-connect">How the two systems connect</h2>
+          <figure class="article-image">
+            <img src="assets/images/post1-illustration-sis-sync.webp" alt="Campus management system sending a student record to the student information system" width="1200" height="675" loading="lazy" decoding="async" />
+          </figure>
+          <p>
+            A well-run setup connects the systems so data is entered once. The usual pattern looks like this:
+          </p>
+          <ol>
+            <li>The campus management system holds the applicant record from enquiry to acceptance.</li>
+            <li>When the student accepts the offer and pays the deposit, the record is marked "ready for enrolment".</li>
+            <li>A scheduled export, webhook or API call sends the student's details, programme and intake to the SIS.</li>
+            <li>The SIS creates the official student record and returns a student ID.</li>
+            <li>The campus platform stores that ID, so later steps (classes, exams, communication) stay linked to the same person.</li>
+          </ol>
+          <p>
+            Ask any vendor which of these methods they support and whether the sync is one-way or two-way. One-way (campus platform → SIS) is enough for most institutions.
+          </p>
+
+          <h2 id="example-one-students-journey-across-both-systems">Example: one student's journey across both systems</h2>
+          <figure class="article-image">
+            <img src="assets/images/post1-photo-student-applying.webp" alt="Student applying to university on her smartphone" width="1200" height="675" loading="lazy" decoding="async" />
+          </figure>
+          <p>
+            Aisha fills in an enquiry form after seeing an advert. The campus management system creates her record, scores the lead and assigns a counsellor, who replies on WhatsApp the same day. Aisha applies online, uploads her transcript and books an interview. After the interview she receives a conditional offer, pays her deposit online and completes her visa checklist.
+          </p>
+          <p>
+            Only then is her record sent to the SIS, which creates her official student number and registers her for modules. From that point the SIS holds her grades and attendance, while the campus platform continues to handle her live classes, exam proctoring and messages, all still linked to the same record.
+          </p>
+
+          <h2 id="common-mistakes-when-choosing">Common mistakes when choosing</h2>
+          <ul>
+            <li><strong>Buying for one team only.</strong> Admissions, finance, registry and IT should all agree on who owns each step.</li>
+            <li><strong>Ignoring the hand-off.</strong> Ask to see the SIS integration working, not just a slide.</li>
+            <li><strong>Over-customising.</strong> Start from a template built for your institution type, then change only what you must.</li>
+            <li><strong>Forgetting reporting.</strong> Make sure leadership can see the full funnel, from enquiry to enrolled student.</li>
+          </ul>
+
+          <h2 id="k-12-schools-vs-universities-does-the-answer-change">K-12 schools vs universities: does the answer change?</h2>
+          <p>
+            In K-12 schools the "student information system" often also handles timetables, report cards and parent communication, while admissions may still run on paper forms and phone calls. A campus platform adds online enquiries, tours, assessments, waiting lists and fee plans in front of the SIS, with a parent portal so families can see every step.
+          </p>
+          <p>
+            In universities the SIS is usually a large, long-standing system owned by the registry. The bigger gaps are in international recruitment, agents, credibility interviews and visa milestones. Here a campus management system adds the most value before enrolment and then keeps classes and exams connected to the same record.
+          </p>
+
+          <h2 id="questions-to-ask-vendors-before-you-buy">Questions to ask vendors before you buy</h2>
+          <ol>
+            <li>Which parts of the student journey does your platform cover, and which does it leave to the SIS?</li>
+            <li>Can you show the SIS hand-off working with a system like ours?</li>
+            <li>Is the integration one-way or two-way, and how often does it run?</li>
+            <li>Who owns the student record at each stage?</li>
+            <li>Can admissions staff change forms, stages and messages without IT?</li>
+            <li>How is access controlled for each team and role?</li>
+            <li>What reports show the full journey from enquiry to enrolment?</li>
+            <li>What does migration from our current spreadsheets and tools involve?</li>
+          </ol>
+
+          <h2 id="cost-and-timeline">Cost and timeline</h2>
+          <p>
+            Costs depend on student numbers, modules and how much the institution wants to configure. Modular platforms let you start with the step that hurts most, often recruitment and admissions, then add fees, compliance, classes or exams as you grow. A connected campus platform can usually go live for one intake in a matter of weeks when it starts from an institution template; replacing an SIS is a much bigger project and is rarely needed to fix admissions problems.
+          </p>
+
+          <h2 id="the-next-step-ai-assistants-that-work-across-both-systems">The next step: AI assistants that work across both systems</h2>
+          <p>
+            AI assistants are starting to sit on top of campus platforms. Used well, they find stuck applications, draft replies to applicants, summarise files before interviews and book meetings. The important design choice is approval: the assistant prepares the work, and a member of staff approves every change. That keeps records in both the campus platform and the SIS accurate and auditable.
+          </p>
+
+          <h2 id="quick-glossary">Quick glossary</h2>
+          <div class="table-scroll" role="region" aria-label="Quick glossary of campus systems" tabindex="0">
+            <table>
+              <thead>
+                <tr><th scope="col">Term</th><th scope="col">Meaning</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">SIS (student information system)</th><td>The official record of enrolled students: modules, grades, attendance, transcripts</td></tr>
+                <tr><th scope="row">Campus management system</th><td>Software for the wider student journey: recruitment, admissions, fees, compliance, classes and exams</td></tr>
+                <tr><th scope="row">CRM (education CRM)</th><td>The recruitment part of the journey: enquiries, follow-ups, scoring and conversion</td></tr>
+                <tr><th scope="row">LMS (learning management system)</th><td>Delivers course content, assignments and quizzes</td></tr>
+                <tr><th scope="row">ERP</th><td>Institution-wide finance, HR and payroll; connects to the systems above</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="how-campus-d2-fits">How Campus D² fits</h2>
+          <p>
+            Campus D² is a connected campus platform. It covers recruitment, admissions, fees, visa compliance, live classes, proctored exams and AI interviews on one student record, and hands enrolled students to your existing SIS. RITA, its built-in AI assistant, finds stuck applications and drafts replies, and staff approve every action. <a href="/contact">Book a demo</a> to see it with your own institution template.
+          </p>
+
+          <section class="cta-band" aria-labelledby="cta-heading">
+            <h2 id="cta-heading">See Campus D² with your own institution template</h2>
+            <a class="demo-button" href="/contact">Book a demo</a>
+          </section>
+
+          <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+          <div class="faq-list">
+            <details open>
+              <summary><h3>Is a campus management system the same as a student information system?</h3></summary>
+              <p>No. A student information system manages the official academic record after enrolment. A campus management system manages the wider journey, including recruitment, admissions, fees and exams, and usually connects to the SIS.</p>
+            </details>
+            <details>
+              <summary><h3>Can a campus management system replace an SIS?</h3></summary>
+              <p>Some platforms include SIS features, but many institutions keep their existing SIS for grades and transcripts and use a campus platform for everything around it, connected through integrations.</p>
+            </details>
+            <details>
+              <summary><h3>What is the difference between an SIS and an LMS?</h3></summary>
+              <p>An SIS stores records such as courses, grades and attendance. A learning management system (LMS) delivers course content and assignments. They are usually connected.</p>
+            </details>
+            <details>
+              <summary><h3>Which is better for admissions teams?</h3></summary>
+              <p>A campus management system, because it covers enquiries, applications, documents, interviews and offers before a student exists in the SIS.</p>
+            </details>
+            <details>
+              <summary><h3>What data moves from a campus management system to an SIS?</h3></summary>
+              <p>Usually the student's personal details, programme, intake, fee status and key documents. Grades and attendance then live in the SIS.</p>
+            </details>
+            <details>
+              <summary><h3>Is an ERP the same as a campus management system?</h3></summary>
+              <p>Not exactly. An ERP usually covers finance, HR and payroll across the whole institution. A campus management system focuses on the student journey and connects to the ERP and SIS.</p>
+            </details>
+            <details>
+              <summary><h3>Which comes first: SIS or campus management system?</h3></summary>
+              <p>Most institutions already have an SIS. If the pain is in recruitment and admissions, add a campus management system and connect it to the existing SIS.</p>
+            </details>
+          </div>
+        </article>
+        <aside class="article-sidebar" aria-label="Article navigation and contact">
+          <details class="toc-card" open>
+            <summary>On this page</summary>
+            <ul>
+              <li><a href="#what-is-a-student-information-system-sis">What is a student information system (SIS)?</a></li>
+              <li><a href="#what-is-a-campus-management-system">What is a campus management system?</a></li>
+              <li><a href="#student-information-system-vs-campus-management-system-side-by-side">Student information system vs campus management system: side by side</a></li>
+              <li><a href="#do-you-need-both">Do you need both?</a></li>
+              <li><a href="#how-to-decide-what-to-buy-first">How to decide what to buy first</a></li>
+              <li><a href="#why-the-difference-matters">Why the difference matters</a></li>
+              <li><a href="#where-does-a-learning-management-system-lms-fit">Where does a learning management system (LMS) fit?</a></li>
+              <li><a href="#signs-you-have-outgrown-spreadsheets-and-a-standalone-sis">Signs you have outgrown spreadsheets and a standalone SIS</a></li>
+              <li><a href="#how-the-two-systems-connect">How the two systems connect</a></li>
+              <li><a href="#example-one-students-journey-across-both-systems">Example: one student's journey across both systems</a></li>
+              <li><a href="#common-mistakes-when-choosing">Common mistakes when choosing</a></li>
+              <li><a href="#k-12-schools-vs-universities-does-the-answer-change">K-12 schools vs universities: does the answer change?</a></li>
+              <li><a href="#questions-to-ask-vendors-before-you-buy">Questions to ask vendors before you buy</a></li>
+              <li><a href="#cost-and-timeline">Cost and timeline</a></li>
+              <li><a href="#the-next-step-ai-assistants-that-work-across-both-systems">The next step: AI assistants that work across both systems</a></li>
+              <li><a href="#quick-glossary">Quick glossary</a></li>
+              <li><a href="#how-campus-d2-fits">How Campus D² fits</a></li>
+              <li><a href="#cta-heading">See Campus D² with your own institution template</a></li>
+              <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+            </ul>
+          </details>
+          <div class="sidebar-demo">
+            <h2>See Campus D² with your own institution template</h2>
+            <a class="demo-button" href="/contact">Book a demo</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <footer>
+      <div class="fw">
+        <div class="fcols" id="fcols">
+          <div>
+            <a class="brand" href="index.html" data-go="home">
+              <img class="brandlogo" src="assets/insights/regsoft-footer.png" alt="Regsoft" />
+            </a>
+            <p class="blurb">
+              A technology group headquartered in the United States, partnering
+              with organisations worldwide.
+            </p>
+            <div class="social" role="group" aria-label="Social media">
+              <a href="https://www.linkedin.com/company/regsoft-ai" aria-label="LinkedIn">LinkedIn</a>
+              <a href="https://x.com/regsoft_ai" aria-label="X">X</a>
+            </div>
+          </div>
+          <div>
+            <h4>Services</h4>
+            <ul>
+              <li><a href="index.html?page=svc-software">Software Engineering &amp; Enterprise Solutions</a></li>
+              <li><a href="index.html?page=svc-cloud">Cloud &amp; IT Infrastructure</a></li>
+              <li><a href="index.html?page=svc-managed">Managed IT Services</a></li>
+              <li><a href="index.html?page=svc-consulting">IT Consulting</a></li>
+              <li><a href="index.html?page=svc-web">Web &amp; Application Development</a></li>
+              <li><a href="index.html?page=svc-marketing">Digital Marketing &amp; Branding</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Products</h4>
+            <ul>
+              <li><a href="index.html?page=products/ni-mindset">NI Mindset</a></li>
+              <li><a href="index.html?page=products/campus-d2">Campus D²</a></li>
+              <li><a href="index.html?page=products/school-d2">School D²</a></li>
+              <li><a href="index.html?page=products/corporate-d2">Corporate D²</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>About us</h4>
+            <ul>
+              <li><a href="index.html?page=about">Who we are</a></li>
+              <li><a href="index.html?page=leadership">Leadership</a></li>
+              <li><a href="index.html?page=values">Our values</a></li>
+              <li><a href="index.html?page=careers">Careers</a></li>
+              <li><a href="index.html?page=investors">Investors</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="index.html?page=news">Newsroom</a></li>
+              <li><a href="index.html?page=contact">Contact us</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="fbase">
+          <span>© 2026 Regsoft, Inc. All rights reserved.</span>
+          <nav aria-label="Legal">
+            <a href="index.html?page=legal-privacy">Privacy policy</a>
+            <a href="index.html?page=legal-terms">Terms of use</a>
+            <a href="index.html?page=legal-cookies">Cookie policy</a>
+            <a href="index.html?page=legal-access">Accessibility statement</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const nav = document.getElementById("mainnav");
+      const mega = document.getElementById("mega");
+      const hdr = document.getElementById("hdr");
+      const mob = document.getElementById("mob");
+      const burger = document.getElementById("burger");
+      const toc = document.querySelector(".toc-card");
+      const tocBreakpoint = matchMedia("(max-width: 900px)");
+      let menuTimer;
+
+      function syncTocState() {
+        toc.open = !tocBreakpoint.matches;
+      }
+
+      syncTocState();
+      tocBreakpoint.addEventListener("change", syncTocState);
+
+      function setMegaHeight() {
+        const panel = mega.querySelector(".mpanel.open");
+        mega.style.height = panel ? `${panel.offsetHeight}px` : "0px";
+      }
+
+      function closeMenus() {
+        clearTimeout(menuTimer);
+        nav.querySelectorAll("button").forEach((button) => {
+          button.setAttribute("aria-expanded", "false");
+        });
+        mega.querySelectorAll(".mpanel").forEach((panel) => {
+          panel.classList.remove("open");
+        });
+        mega.classList.remove("open");
+        mega.style.height = "0px";
+      }
+
+      function openMenu(key) {
+        nav.querySelectorAll("button").forEach((button) => {
+          button.setAttribute("aria-expanded", String(button.dataset.k === key));
+        });
+        mega.querySelectorAll(".mpanel").forEach((panel) => {
+          panel.classList.toggle("open", panel.id === `p-${key}`);
+        });
+        mega.classList.add("open");
+        requestAnimationFrame(setMegaHeight);
+      }
+
+      nav.addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-k]");
+        if (!button) return;
+        if (button.getAttribute("aria-expanded") === "true") closeMenus();
+        else openMenu(button.dataset.k);
+      });
+
+      if (matchMedia("(hover:hover) and (pointer:fine)").matches) {
+        nav.addEventListener("mouseover", (event) => {
+          const item = event.target.closest("button[data-k], a");
+          if (!item) return;
+          clearTimeout(menuTimer);
+          if (item.dataset.k) menuTimer = setTimeout(() => openMenu(item.dataset.k), 110);
+          else closeMenus();
+        });
+        hdr.addEventListener("mouseleave", () => {
+          clearTimeout(menuTimer);
+          menuTimer = setTimeout(closeMenus, 220);
+        });
+        hdr.addEventListener("mouseenter", () => clearTimeout(menuTimer));
+      }
+
+      function toggleMobileMenu(open) {
+        mob.classList.toggle("open", open);
+        burger.setAttribute("aria-expanded", String(open));
+        burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        document.body.style.overflow = open ? "hidden" : "";
+      }
+
+      burger.setAttribute("aria-controls", "mob");
+      burger.addEventListener("click", () => {
+        toggleMobileMenu(!mob.classList.contains("open"));
+      });
+      document.addEventListener("click", (event) => {
+        if (!event.target.closest("header.site")) closeMenus();
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          closeMenus();
+          toggleMobileMenu(false);
+        }
+      });
+      window.addEventListener("resize", () => {
+        setMegaHeight();
+        if (innerWidth > 1080) toggleMobileMenu(false);
+      });
+    </script>
+  </body>
+</html>
